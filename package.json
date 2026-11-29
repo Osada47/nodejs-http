@@ -1,0 +1,11 @@
+{
+    "name": "nodejs-http",
+    "version": "1.0.0",
+    "private": true,
+    "scripts": {
+        "start": "node index.js"
+    },
+    "dependencies": {
+        "pug": "^3.0.3"
+    }
+}
