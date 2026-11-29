@@ -13,4 +13,4 @@ ENV TZ=Asia/Tokyo
 
 WORKDIR /app
 COPY . /app
-CMD ["sh", "run.sh"]
+CMD ["node", "index.js"]
