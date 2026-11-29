@@ -13,4 +13,6 @@ ENV TZ=Asia/Tokyo
 
 WORKDIR /app
 COPY . /app
+RUN npm install --omit=dev
+
 CMD ["node", "index.js"]
